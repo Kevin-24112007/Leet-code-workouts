@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0015-3sum) |
 | [0064-minimum-path-sum](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0064-minimum-path-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0084-largest-rectangle-in-histogram) |
+| [0119-pascals-triangle-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0119-pascals-triangle-ii) |
 | [0164-maximum-gap](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0164-maximum-gap) |
 | [0212-word-search-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0212-word-search-ii) |
 | [0274-h-index](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0274-h-index) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0064-minimum-path-sum) |
+| [0119-pascals-triangle-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0119-pascals-triangle-ii) |
 | [0396-rotate-function](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0396-rotate-function) |
 | [0474-ones-and-zeroes](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0474-ones-and-zeroes) |
 | [0647-palindromic-substrings](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0647-palindromic-substrings) |
