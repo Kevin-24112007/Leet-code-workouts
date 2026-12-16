@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3693-climbing-stairs-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3693-climbing-stairs-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3875-construct-uniform-parity-array-i) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-maximum-repeating-substring](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1668-maximum-repeating-substring) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Bucket Sort
 |  |
 | ------- |
