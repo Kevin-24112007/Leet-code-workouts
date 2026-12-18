@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1158-market-analysis-i](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1158-market-analysis-i) |
 | [1164-product-price-at-a-given-date](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1164-product-price-at-a-given-date) |
 | [1193-monthly-transactions-i](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1193-monthly-transactions-i) |
+| [1280-students-and-examinations](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1280-students-and-examinations) |
 | [1301-reformat-department-table](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1301-reformat-department-table) |
 ## Combinatorics
 |  |
