@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3894-traffic-signal-color) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Number Theory
 |  |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1535-find-the-winner-of-an-array-game](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1535-find-the-winner-of-an-array-game) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3894-traffic-signal-color](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/3894-traffic-signal-color) |
 ## Game Theory
 |  |
 | ------- |
