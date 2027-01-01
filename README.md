@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0275-h-index-ii](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0278-first-bad-version) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -437,4 +438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0973-k-closest-points-to-origin) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kevin-24112007/Leet-code-workouts/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
